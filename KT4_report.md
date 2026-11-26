@@ -3,8 +3,8 @@
 
 Вместо bash используется fish
 
-![[Pasted image 20261126172156.png]]
+![screens](<screens/Pasted image 20261126172156.png>)
 
 Скрипт:
 
-![[Pasted image 20261126172232.png]]
+![screens](<screens/Pasted image 20261126172232.png>)
