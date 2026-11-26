@@ -2,7 +2,7 @@
 Группа: ИТ-9.24.3
 
 Команды и их вывод:
-![[Pasted image 20261126170756.png]]
+![screens](<screens/Pasted image 20261126170756.png>)
 
 Обновление: 
-![[Pasted image 20261126171128.png]]
+![screens](<screens/Pasted image 20261126171128.png>)
