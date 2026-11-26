@@ -3,6 +3,6 @@
 
 Команды и работа скрипта:
 
-![[Pasted image 20261126173346.png]]
+![screens](<screens/Pasted image 20261126173346.png>)
 
 Сам скрипт предоставлен файлом app.sh
